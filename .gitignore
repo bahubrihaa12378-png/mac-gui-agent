@@ -1,2 +1,20 @@
-.vscode/
+# Python artifacts
 __pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# macOS metadata
+.DS_Store
+
+# Agent debug & benchmark outputs
+debug_steps/
+*.png
+bench_*.json
+benchmark_results.json
+
+# IDE
+.vscode/
+.idea/
