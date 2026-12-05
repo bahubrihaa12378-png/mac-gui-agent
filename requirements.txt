@@ -1,0 +1,11 @@
+---
+
+## 2. `requirements.txt`
+
+```text
+mlx
+mlx-vlm
+mss
+pillow
+pyautogui
+pydantic>=2.0.0
