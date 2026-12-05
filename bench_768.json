@@ -1,0 +1,217 @@
+{
+  "timestamp": "2026-12-05T16:39:06",
+  "model_id": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+  "max_width": 768,
+  "runs": [
+    {
+      "task_name": "calc_multiply",
+      "goal": "Open Calculator, type 42*18, and press return",
+      "model_id": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+      "max_width": 768,
+      "finished": false,
+      "verified": true,
+      "steps_taken": 6,
+      "parse_errors": 0,
+      "blocked_retries": 3,
+      "total_time_s": 103.13890645792708,
+      "peak_metal_gb": 3.5192785672843456,
+      "steps": [
+        {
+          "step": 1,
+          "capture_ms": 354.9138749949634,
+          "inference_ms": 13513.266999972984,
+          "parse_ms": 11.759415967389941,
+          "exec_ms": 1783.865375095047,
+          "total_ms": 15690.909500000998,
+          "action": "open_app",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 2,
+          "capture_ms": 314.09283296670765,
+          "inference_ms": 23186.500875046477,
+          "parse_ms": 8.758916985243559,
+          "exec_ms": 2086.6251250263304,
+          "total_ms": 25599.992250092328,
+          "action": "type",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 3,
+          "capture_ms": 312.63316597323865,
+          "inference_ms": 15526.796167017892,
+          "parse_ms": 5.998708074912429,
+          "exec_ms": 0.0,
+          "total_ms": 15849.135750089772,
+          "action": "type",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 4,
+          "capture_ms": 370.00208301469684,
+          "inference_ms": 13271.948000066914,
+          "parse_ms": 4.781792056746781,
+          "exec_ms": 0.0,
+          "total_ms": 13648.98691594135,
+          "action": "type",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 5,
+          "capture_ms": 438.08662495575845,
+          "inference_ms": 13174.603541963734,
+          "parse_ms": 6.519875023514032,
+          "exec_ms": 1247.7004579268396,
+          "total_ms": 14869.403332937509,
+          "action": "hotkey",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 6,
+          "capture_ms": 296.3685840368271,
+          "inference_ms": 15177.929541096091,
+          "parse_ms": 1.354167005047202,
+          "exec_ms": 0.0,
+          "total_ms": 15477.305582957342,
+          "action": "hotkey",
+          "blocked": true,
+          "parse_error": false
+        }
+      ]
+    },
+    {
+      "task_name": "calc_addition",
+      "goal": "Open Calculator, type 125+375, and press return",
+      "model_id": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+      "max_width": 768,
+      "finished": false,
+      "verified": true,
+      "steps_taken": 6,
+      "parse_errors": 0,
+      "blocked_retries": 3,
+      "total_time_s": 96.68108966597356,
+      "peak_metal_gb": 3.508445143699646,
+      "steps": [
+        {
+          "step": 1,
+          "capture_ms": 295.11054197791964,
+          "inference_ms": 14469.299833057448,
+          "parse_ms": 3.8260830333456397,
+          "exec_ms": 1954.1096249595284,
+          "total_ms": 16724.990500020795,
+          "action": "open_app",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 2,
+          "capture_ms": 259.26304096356034,
+          "inference_ms": 13388.36350000929,
+          "parse_ms": 6.103915977291763,
+          "exec_ms": 0.0,
+          "total_ms": 13656.184542109258,
+          "action": "open_app",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 3,
+          "capture_ms": 371.28654203843325,
+          "inference_ms": 14341.49083297234,
+          "parse_ms": 26.897458941675723,
+          "exec_ms": 3318.141792085953,
+          "total_ms": 18073.532249894924,
+          "action": "type",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 4,
+          "capture_ms": 292.87162504624575,
+          "inference_ms": 16244.515167083591,
+          "parse_ms": 4.096125019714236,
+          "exec_ms": 0.0,
+          "total_ms": 16543.640375020914,
+          "action": "type",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 5,
+          "capture_ms": 557.2192500112578,
+          "inference_ms": 15200.19595802296,
+          "parse_ms": 1.4005419798195362,
+          "exec_ms": 0.0,
+          "total_ms": 15762.883999967016,
+          "action": "type",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 6,
+          "capture_ms": 375.1571250613779,
+          "inference_ms": 12541.492333053611,
+          "parse_ms": 2.9195420211181045,
+          "exec_ms": 990.9372499678284,
+          "total_ms": 13912.253415910527,
+          "action": "hotkey",
+          "blocked": false,
+          "parse_error": false
+        }
+      ]
+    },
+    {
+      "task_name": "open_notes",
+      "goal": "Open Notes and stop once it is open",
+      "model_id": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+      "max_width": 768,
+      "finished": true,
+      "verified": true,
+      "steps_taken": 3,
+      "parse_errors": 0,
+      "blocked_retries": 1,
+      "total_time_s": 38.42512504197657,
+      "peak_metal_gb": 3.523291952908039,
+      "steps": [
+        {
+          "step": 1,
+          "capture_ms": 353.83754200302064,
+          "inference_ms": 10889.118292019702,
+          "parse_ms": 4.084874992258847,
+          "exec_ms": 1628.705041948706,
+          "total_ms": 12877.845625043847,
+          "action": "open_app",
+          "blocked": false,
+          "parse_error": false
+        },
+        {
+          "step": 2,
+          "capture_ms": 258.0378330312669,
+          "inference_ms": 13256.949040922336,
+          "parse_ms": 3.8812089478597045,
+          "exec_ms": 0.0,
+          "total_ms": 13520.955416024663,
+          "action": "open_app",
+          "blocked": true,
+          "parse_error": false
+        },
+        {
+          "step": 3,
+          "capture_ms": 379.33383299969137,
+          "inference_ms": 9642.333665979095,
+          "parse_ms": 1.4414999168366194,
+          "exec_ms": 0.23616710677742958,
+          "total_ms": 10024.904082994908,
+          "action": "done",
+          "blocked": false,
+          "parse_error": false
+        }
+      ]
+    }
+  ]
+}
